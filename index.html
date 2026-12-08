@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sanchay Sarathe</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080d1b;
+    color: white;
+    font-family: Arial;
+    text-align: center;
+}
+
+nav {
+    background: #17243b;
+    padding: 22px;
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: cyan;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+.hero {
+    padding: 80px 15px;
+}
+
+h1 {
+    color: cyan;
+    font-size: 40px;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 5px cyan; }
+    to { text-shadow: 0 0 25px blue; }
+}
+
+h2 {
+    color: yellow;
+    margin-bottom: 20px;
+}
+
+.box {
+    background: #172d4a;
+    width: 80%;
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid cyan;
+    transition: 0.4s;
+}
+
+.box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px cyan;
+}
+
+p {
+    margin: 15px;
+    font-size: 18px;
+}
+
+progress {
+    width: 80%;
+    height: 18px;
+    accent-color: cyan;
+}
+
+button {
+    background: cyan;
+    color: black;
+    border: none;
+    padding: 13px 25px;
+    margin: 10px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: yellow;
+}
+
+footer {
+    padding: 30px;
+    color: gray;
+}
+h1 {
+    animation: glow 2s infinite alternate;
+    text-shadow: 0 0 10px cyan, 0 0 20px cyan;
+}
+
+@keyframes glow {
+    from {
+        color: cyan;
+        text-shadow: 0 0 10px cyan;
+    }
+    to {
+        color: yellow;
+        text-shadow: 0 0 25px yellow;
+    }
+}
+@media (max-width: 600px) {
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+        font-size: 14px;
+    }
+
+    .box {
+        width: 92%;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">HOME</a>
+<a href="#about">ABOUT</a>
+<a href="#skills">SKILLS</a>
+<a href="#contact">CONTACT</a>
+</nav>
+
+<div class="hero" id="home">
+<h1>WELCOME TO MY WEBSITE</h1>
+<h2>I AM SANCHAY SARATHE</h2>
+<p>Welcome to my personal website!</p>
+</div>
+
+<div class="box" id="about">
+<h2>ABOUT ME</h2>
+<p>My name is Sanchay Sarathe.</p>
+<p>I am learning computer skills and website development.</p>
+</div>
+
+<div class="box" id="skills">
+<h2>MY SKILLS</h2>
+<p>MS Word</p>
+<p>MS Excel</p>
+<p>Photoshop</p>
+<p>Web Development</p>
+</div>
+
+<div class="box">
+<h2>MY SKILLS LEVEL</h2>
+<p>MS Word</p>
+<progress value="70" max="100"></progress>
+<p>MS Excel</p>
+<progress value="50" max="100"></progress>
+<p>Photoshop</p>
+<progress value="40" max="100"></progress>
+<p>Web Development</p>
+<progress value="30" max="100"></progress>
+</div>
+
+<div class="box">
+<h2>FOLLOW ME</h2>
+<a href="https://www.instagram.com/" target="_blank">
+<button>INSTAGRAM</button>
+</a>
+<a href="https://www.youtube.com/" target="_blank">
+<button>YOUTUBE</button>
+</a>
+</div>
+
+<div class="box" id="contact">
+<h2>CONTACT ME</h2>
+<p>Name: Sanchay Sarathe</p>
+<p>Thank you for visiting my website!</p>
+</div>
+
+<footer>
+<p>Created by Sanchay Sarathe</p>
+<p>© 2026 All Rights Reserved</p>
+</footer>
+<div class="box">
+<h2>MY PROJECTS</h2>
+
+<p>1. MS Word Projects</p>
+<p>2. Excel Marksheet</p>
+<p>3. Photoshop Editing</p>
+<p>4. Website Development</p>
+
+</div>
+<div class="box">
+<h2>SAY HELLO</h2>
+
+<button onclick="alert('Welcome to Sanchay Sarathe Website!')">
+CLICK HERE
+</button>
+
+</div>
+<div class="box">
+<h2>LIVE CLOCK</h2>
+<h1 id="clock"></h1>
+</div>
+
+<script>
+function showTime() {
+    document.getElementById("clock").innerHTML =
+    new Date().toLocaleTimeString();
+}
+setInterval(showTime, 1000);
+showTime();
+</script>
+<button onclick="window.scrollTo({top:0, behavior:'smooth'})">
+BACK TO TOP ↑
+</button>
+</body>
+</html>
